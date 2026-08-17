@@ -36,12 +36,12 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "agno>=2.0,<3",
-    "openai>=1.99,<3",
+    "agno>=2.9.0,<3",
+    "openai>=3.0.0,<4",
     "pydantic>=2.11,<3",
-    "pydantic-settings>=2.8,<3",
-    "pypdf>=5,<7",
-    "typer>=0.16,<1",
+    "pydantic-settings>=2.15.0,<3",
+    "pypdf>=6.16.0,<7",
+    "typer>=0.27.1,<1",
 ]
 
 [project.urls]
@@ -55,14 +55,14 @@ Changelog = "https://github.com/ankunhou/movie-breakdown/blob/main/CHANGELOG.md"
 movie-breakdown = "movie_breakdown.cli:main"
 
 [build-system]
-requires = ["uv_build>=0.10.0,<0.11.0"]
+requires = ["uv_build>=0.12.4,<0.13.0"]
 build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
     "pytest>=8.4,<10",
     "pytest-cov>=6,<8",
-    "ruff>=0.12,<1",
+    "ruff>=0.16.3,<1",
 ]
 
 [tool.ruff]
